@@ -1,0 +1,10 @@
+$kind: http-request
+name: GET seccion
+description: ""
+url: http://localhost:8080/admin/secciones/
+method: GET
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_12zx}}"
+order: 8000

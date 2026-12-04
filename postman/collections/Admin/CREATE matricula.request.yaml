@@ -1,0 +1,24 @@
+$kind: http-request
+description: ""
+url: http://localhost:8080/admin/matriculas/nuevo
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"idAlumno\": 6 ,\r
+
+    \  \"idSeccion\": 1020,\r
+
+    \  \"estado\": \"EN_CURSO\",\r
+
+    \  \"nota\" : 0,\r
+
+    \  \"periodo\": \"2026-2\"\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_138q}}"
+order: 7000

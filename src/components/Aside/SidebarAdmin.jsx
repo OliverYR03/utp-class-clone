@@ -13,6 +13,7 @@ const opciones = [
   { label: "Inicio", href: "/admin", icon: Home },
   { label: "Alumnos", href: "/admin/alumnos", icon: BookOpen },
   { label: "Profesores", href: "/admin/profesores", icon: CalendarDays },
+  { label: "Matriculas", href: "/admin/matriculas", icon: Clipboard },
 ];
 
 export default function SidebarDocente({ onMenuClick }) {

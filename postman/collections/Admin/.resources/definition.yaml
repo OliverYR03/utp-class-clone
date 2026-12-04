@@ -6,3 +6,12 @@ variables:
   - key: json_web_token_04ul
     secret: true
     disabled: false
+  - key: json_web_token_138q
+    secret: true
+    disabled: false
+  - key: json_web_token_12zx
+    secret: true
+    disabled: false
+  - key: json_web_token_1406
+    secret: true
+    disabled: false

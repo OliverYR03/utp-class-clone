@@ -9,4 +9,4 @@ auth:
   type: bearer
   credentials:
     token: "{{json_web_token_04ul}}"
-order: 2607
+order: 2000

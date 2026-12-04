@@ -1,6 +1,6 @@
 $kind: http-request
 description: ""
-url: localhost:8080/admin/usuarios/P26000013/info
+url: localhost:8080/admin/usuarios/A27000002/info
 method: GET
 body:
   type: json

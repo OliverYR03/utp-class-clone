@@ -1,0 +1,27 @@
+$kind: http-request
+name: GET seccion
+description: ""
+url: http://localhost:8080/admin/matriculas/15/update
+method: PUT
+body:
+  type: json
+  content: "{\r
+
+    \  \"numero\": \"01022\",\r
+
+    \  \"idCurso\": 1,\r
+
+    \  \"idAula\": 12,\r
+
+    \  \"idProfesor\": 15,\r
+
+    \  \"periodo\": \"2026-2\",\r
+
+    \  \"turno\": \"NOCHE\"\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_1406}}"
+order: 8695

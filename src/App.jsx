@@ -16,7 +16,7 @@ import PortalAdmin from './pages/Admin/PortalAdmin.jsx'
 import PortalAdminLayout from './pages/Admin/PortalAdminLayout.jsx'
 import PortalAdminCrudProfesores from './pages/Admin/PortalAdminCrudProfesores.jsx'
 import PortalAdminCrudAlumnos from './pages/Admin/PortalAdminCrudAlumnos.jsx'
-
+import PortalAdminCrudMatriculas from './pages/Admin/PortalAdminCrudMatriculas.jsx'
 
 function App() {
   
@@ -48,6 +48,7 @@ function App() {
                   <Route index element={<PortalAdmin />} />
                   <Route path="profesores" element={<PortalAdminCrudProfesores /> } />
                   <Route path="alumnos" element={<PortalAdminCrudAlumnos /> } />
+                  <Route path="matriculas" element={<PortalAdminCrudMatriculas /> } />
                 </Route>
               </Route>
             </Routes>

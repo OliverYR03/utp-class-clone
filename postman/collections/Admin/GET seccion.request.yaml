@@ -1,0 +1,26 @@
+$kind: http-request
+description: ""
+url: http://localhost:8080/admin/secciones/nuevo
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"numero\": \"01030\",\r
+
+    \  \"idCurso\": 1,\r
+
+    \  \"idAula\": 12,\r
+
+    \  \"idProfesor\": 15,\r
+
+    \  \"periodo\": \"2026-2\",\r
+
+    \  \"turno\": \"MAÑANA\"\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_12zx}}"
+order: 10000
